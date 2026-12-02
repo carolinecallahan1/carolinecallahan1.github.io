@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Phone Number Generator</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <header class="site-header">
+        <h1>Phone Number Generator</h1>
+    </header>
+    <main>
+        <form class="phone-card" id="phone-form" aria-labelledby="form-title">
+            <h2 id="form-title">Enter your phone number</h2>
+            <p id="phone-help">Please enter your 10-digit phone number.</p>
+            <label class="visually-hidden" for="phone-number">Phone number</label>
+            <input type="tel" id="phone-number" name="phone-number"
+                placeholder="(___) ___-____" autocomplete="off"
+                aria-describedby="phone-help" inputmode="tel">
+            <div class="keypad" role="group" aria-label="Numeric keypad">
+                <button type="button" class="key number-key" data-number="1">1</button>
+                <button type="button" class="key number-key" data-number="2">2</button>
+                <button type="button" class="key number-key" data-number="3">3</button>
+                <button type="button" class="key number-key" data-number="4">4</button>
+                <button type="button" class="key number-key" data-number="5">5</button>
+                <button type="button" class="key number-key" data-number="6">6</button>
+                <button type="button" class="key number-key" data-number="7">7</button>
+                <button type="button" class="key number-key" data-number="8">8</button>
+                <button type="button" class="key number-key" data-number="9">9</button>
+                <button type="button" class="key action-key" id="clear-button" aria-label="Clear">C</button>
+                <button type="button" class="key number-key" data-number="0">0</button>
+                <button type="button" class="key action-key" id="backspace-button" aria-label="Backspace">&#9003;</button>
+            </div>
+            <button type="submit" class="continue-button" id="continue-button">Continue</button>
+            <p id="form-message" class="form-message" aria-live="polite"></p>
+        </form>
+    </main>
+    <script src="script.js"></script>
+</body>
+</html>
