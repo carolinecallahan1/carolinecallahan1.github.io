@@ -19,12 +19,13 @@ function randomNumber(number){
 
 // input randomizer function
 function addNumber(number){
+    formMessage.textContent = ""; //clears any previous success/error message as user enters next number
     if (phoneNumber.value.length < 10){ //cannot enter more than 10 digits
         phoneNumber.value += randomNumber(number);
     }
 }
 
-// digital keypad functionality 
+// digital keypad functionality
 for (let i = 0; i < numberKeys.length; i++){
     numberKeys[i].addEventListener("click", function() {
         let number = numberKeys[i].dataset.number;
@@ -45,9 +46,16 @@ clearButton.addEventListener("click", function() {
     phoneNumber.value = "";
 });
 
-// backspace functionality
+// backspace functionality - digital
 backspaceButton.addEventListener("click", function() {
     phoneNumber.value = phoneNumber.value.slice(0, -1);
+});
+
+//backspace functionality - physical keyboard
+phoneNumber.addEventListener("keydown", function(event) {
+    if(event.key === "Delete"){
+        phoneNumber.value = phoneNumber.value.slice(0, -1);
+    }
 });
 
 // continue button functionality
@@ -56,6 +64,7 @@ phoneForm.addEventListener("submit", function(event) {
 
     if(phoneNumber.value.length == 10) {
         formMessage.textContent = "Phone number submitted!";
+        phoneNumber.value = ""; //resets after successful entry
     } else {
         formMessage.textContent = "Please enter all 10 digits.";
     }

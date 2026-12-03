@@ -45,7 +45,7 @@ main {
     box-shadow: 0 16px 48px rgba(23, 27, 46, .12);
 }
 h2 { font-size: 1.85rem; line-height: 1.15; font-weight: 600; }
-#phone-help {
+#phone-help{
     color: var(--color-secondary);
     font-size: .875rem;
     line-height: 1.5;
