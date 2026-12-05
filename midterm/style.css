@@ -1,0 +1,569 @@
+:root {
+    --color-primary: #30854e;
+    --color-secondary: #08605F;
+    --color-accent: #6055d7;
+    --color-neutral: #1C2541;
+    --color-highlight: #6CD4FF;
+
+    --font-primary: 'Outfit', sans-serif;
+    --font-secondary: 'Georgia', serif;
+}
+
+* {
+    box-sizing: border-box;
+}
+
+body {
+    margin: 0;
+    background-color: #f3f6f5;
+    color: var(--color-neutral);
+    font-family: var(--font-secondary);
+    font-size: 17px;
+    line-height: 1.6;
+    min-height: 100vh;
+    display: flex;
+    flex-direction: column;
+}
+
+h1, h2, h3 {
+    font-family: var(--font-primary);
+    font-weight: 600;
+    line-height: 1.3;
+}
+
+h1 {
+    font-size: 48px;
+    margin-top: 0;
+}
+
+h2 {
+    font-size: 36px;
+    color: var(--color-secondary);
+    margin-top: 0;
+    margin-bottom: 15px;
+}
+
+p {
+    margin-top: 10px;
+    margin-bottom: 15px;
+}
+
+.small-text {
+    font-size: 14px;
+}
+
+address {
+    font-style: normal;
+}
+
+img {
+    max-width: 100%;
+    height: auto;
+}
+
+a {
+    color: var(--color-secondary);
+    overflow-wrap: break-word;
+}
+
+a:hover {
+    color: var(--color-accent);
+}
+
+a:focus-visible {
+    outline: 3px solid var(--color-accent);
+    outline-offset: 4px;
+}
+
+/* skip link */
+
+.skip-link {
+    position: absolute;
+    top: -100px;
+    left: 10px;
+    background-color: white;
+    padding: 10px;
+    z-index: 1;
+}
+
+.skip-link:focus {
+    top: 10px;
+}
+
+header {
+    background-color: white;
+    border-bottom: 4px solid var(--color-primary);
+}
+
+nav {
+    max-width: 1200px;
+    margin: auto;
+}
+
+nav ul {
+    display: grid;
+    grid-template-columns: 1fr 1fr 150px 1fr 1fr;
+    align-items: center;
+    text-align: center;
+    list-style: none;
+    margin: 0;
+    padding: 15px;
+    gap: 10px;
+}
+
+nav li {
+    min-width: 0;
+}
+
+nav a {
+    display: block;
+    font-family: var(--font-primary);
+    font-size: 20px;
+    font-weight: 600;
+    color: var(--color-neutral);
+    text-decoration: none;
+    padding: 10px 5px;
+}
+
+nav a:hover {
+    color: var(--color-secondary);
+    text-decoration: underline;
+}
+
+nav .active {
+    color: var(--color-secondary);
+    text-decoration: underline;
+    text-underline-offset: 6px;
+}
+
+.logo img {
+    width: 100px;
+    display: block;
+    margin: auto;
+}
+
+main {
+    width: 100%;
+    max-width: 1200px;
+    margin: auto;
+    padding: 30px;
+    flex: 1;
+}
+
+.hero {
+    background-color: var(--color-secondary);
+    color: white;
+    text-align: center;
+    padding: 45px 30px;
+    border-radius: 10px;
+    margin-bottom: 25px;
+}
+
+.hero p {
+    max-width: 800px;
+    margin: 15px auto;
+    font-size: 20px;
+}
+
+.social-icon {
+    width: 35px;
+    height: 35px;
+    object-fit: contain;
+}
+
+.hero a {
+    color: var(--color-highlight);
+    display: inline-block;
+    padding: 5px;
+}
+
+.hero a:hover {
+    color: white;
+}
+
+.content-grid {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 25px;
+}
+
+.info-card {
+    background-color: white;
+    padding: 25px;
+    border: 1px solid #d5dfdb;
+    border-left: 5px solid var(--color-primary);
+    border-radius: 10px;
+    min-width: 0;
+}
+
+.card-image {
+    width: 100%;
+    height: 250px;
+    object-fit: cover;
+    border-radius: 5px;
+    display: block;
+    margin-bottom: 15px;
+}
+
+.equipment, .full-width {
+    grid-column: 1 / -1;
+}
+
+.materials {
+    background-color: #e8f7ff;
+    border-left-color: var(--color-accent);
+}
+
+footer {
+    background-color: var(--color-neutral);
+    color: white;
+    text-align: center;
+    padding: 25px;
+    margin-top: 20px;
+}
+
+footer p {
+    max-width: 1000px;
+    margin: auto;
+    font-size: 16px;
+}
+
+footer a {
+    color: var(--color-highlight);
+}
+
+footer a:hover {
+    color: white;
+}
+
+.hero a:focus-visible,
+footer a:focus-visible {
+    outline-color: var(--color-highlight);
+}
+
+/* tools page */
+
+.tools-green {
+    color: #b6f5a0;
+}
+
+.equipment-list {
+    columns: 3;
+    column-gap: 30px;
+    padding-left: 25px;
+}
+
+.equipment-list li {
+    margin-bottom: 10px;
+    break-inside: avoid;
+}
+
+/* rules and policies page */
+
+.rules-heading {
+    color: white;
+    font-size: 24px;
+    margin-bottom: 10px;
+}
+
+.hero .cool-rule {
+    font-family: var(--font-primary);
+    font-size: 36px;
+    color: var(--color-highlight);
+    margin: 0 auto;
+    text-align: center;
+}
+
+.rules-list {
+    columns: 2;
+    column-gap: 40px;
+    padding-left: 25px;
+}
+
+.rules-list li {
+    margin-bottom: 12px;
+    break-inside: avoid;
+}
+
+.policies-list {
+    padding-left: 25px;
+}
+
+.policies-list li {
+    margin-bottom: 12px;
+}
+
+/* mischief makers page */
+
+.mischief-heading {
+    color: white;
+    font-size: 28px;
+}
+
+.directory-section {
+    margin-top: 35px;
+    margin-bottom: 35px;
+}
+
+.staff-profile {
+    display: flex;
+    align-items: flex-start;
+    gap: 20px;
+}
+
+.staff-profile div {
+    min-width: 0;
+    flex: 1;
+}
+
+.profile-photo {
+    width: 35%;
+    max-width: 220px;
+    aspect-ratio: 1 / 1;
+    object-fit: cover;
+    border-radius: 5px;
+}
+
+.staff-profile h3 {
+    color: var(--color-secondary);
+    font-size: 26px;
+    margin-top: 0;
+    margin-bottom: 10px;
+}
+
+.staff-profile h4 {
+    margin-top: 20px;
+    margin-bottom: 10px;
+}
+
+.staff-skills {
+    padding-left: 20px;
+}
+
+.staff-skills li {
+    margin-bottom: 8px;
+    break-inside: avoid;
+}
+
+.staff-profile.full-width .staff-skills {
+    columns: 2;
+    column-gap: 30px;
+}
+
+.alumni-grid {
+    display: grid;
+    grid-template-columns: 1fr 1fr 1fr 1fr;
+    gap: 20px;
+}
+
+.alumni-card {
+    text-align: center;
+    padding: 15px;
+    min-width: 0;
+}
+
+.alumni-photo {
+    width: 100%;
+    height: 200px;
+    object-fit: cover;
+    border-radius: 5px;
+}
+
+.alumni-card h3 {
+    color: var(--color-secondary);
+    font-size: 20px;
+    margin-top: 10px;
+    margin-bottom: 5px;
+    overflow-wrap: break-word;
+}
+
+/* tablet */
+
+@media screen and (max-width: 900px) {
+
+    nav ul {
+        grid-template-columns: 1fr 1fr 1fr 1fr;
+    }
+
+    .logo {
+        grid-column: 1 / 5;
+        grid-row: 1;
+    }
+
+    .logo img {
+        width: 85px;
+    }
+
+    main {
+        padding: 20px;
+    }
+
+    .content-grid {
+        gap: 20px;
+    }
+
+    .info-card {
+        padding: 20px;
+    }
+
+    .card-image {
+        height: 180px;
+    }
+
+    h1 {
+        font-size: 40px;
+    }
+
+    h2 {
+        font-size: 32px;
+    }
+
+    .equipment-list {
+        columns: 2;
+    }
+
+    .rules-list {
+        columns: 1;
+    }
+
+    .staff-profile {
+        flex-direction: column;
+    }
+
+    .profile-photo {
+        width: 100%;
+        max-width: 200px;
+    }
+
+    .staff-profile h3 {
+        font-size: 24px;
+    }
+
+    .alumni-grid {
+        grid-template-columns: 1fr 1fr 1fr;
+    }
+
+    .alumni-photo {
+        height: 180px;
+    }
+}
+
+/* mobile */
+
+@media screen and (max-width: 600px) {
+
+    body {
+        font-size: 16px;
+        line-height: 1.5;
+    }
+
+    nav ul {
+        grid-template-columns: 1fr 1fr;
+        padding: 10px;
+        gap: 5px;
+    }
+
+    nav a {
+        font-size: 15px;
+        padding: 12px 5px;
+    }
+
+    .logo {
+        grid-column: 1 / 3;
+    }
+
+    .logo img {
+        width: 75px;
+    }
+
+    main {
+        padding: 12px;
+    }
+
+    .hero {
+        padding: 25px 15px;
+        margin-bottom: 15px;
+    }
+
+    .hero p {
+        font-size: 16px;
+    }
+
+    h1 {
+        font-size: 28px;
+    }
+
+    h2 {
+        font-size: 24px;
+        margin-bottom: 12px;
+    }
+
+    h3 {
+        font-size: 20px;
+    }
+
+    .content-grid {
+        grid-template-columns: 1fr;
+        gap: 15px;
+    }
+
+    .info-card {
+        padding: 15px;
+    }
+
+    .card-image {
+        height: 200px;
+    }
+
+    .equipment-list {
+        columns: 1;
+    }
+
+    .hero .cool-rule {
+        font-size: 24px;
+        line-height: 1.3;
+    }
+
+    .rules-list,
+    .policies-list {
+        padding-left: 18px;
+    }
+
+    .rules-list li,
+    .policies-list li {
+        margin-bottom: 10px;
+    }
+
+    .mischief-heading {
+        font-size: 22px;
+    }
+
+    .staff-profile h3 {
+        font-size: 20px;
+    }
+
+    .profile-photo {
+        max-width: 250px;
+    }
+
+    .staff-profile.full-width .staff-skills {
+        columns: 1;
+    }
+
+    .alumni-grid {
+        grid-template-columns: 1fr 1fr;
+        gap: 15px;
+    }
+
+    .alumni-photo {
+        height: 150px;
+    }
+
+    .alumni-card {
+        padding: 10px;
+    }
+
+    .alumni-card h3 {
+        font-size: 17px;
+    }
+}
