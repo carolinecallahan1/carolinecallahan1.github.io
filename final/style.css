@@ -126,3 +126,159 @@ button:focus-visible, input:focus-visible {
     .key, .continue-button { transition: none; }
     .key:active, .continue-button:active { transform: none; }
 }
+
+.success-card {
+    display: none;
+    text-align: center;
+}
+
+.success-card:target {
+    display: block;
+}
+
+main:has(.success-card:target) #phone-form {
+    display: none;
+}
+
+.success-icon {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    width: 76px;
+    height: 76px;
+    margin: 0 auto 24px;
+    border-radius: 50%;
+    background: var(--color-highlight);
+    color: var(--color-primary);
+    font-family: var(--font-primary);
+    font-size: 40px;
+    font-weight: 600;
+}
+
+.success-card h2 {
+    margin-bottom: 16px;
+    line-height: 1.25;
+}
+
+.success-card p {
+    color: var(--color-secondary);
+    font-family: var(--font-secondary);
+    font-size: 0.875rem;
+    line-height: 1.6;
+    margin: 0 0 28px;
+}
+
+a.continue-button {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-family: var(--font-primary);
+    text-align: center;
+    text-decoration: none;
+}
+
+a.continue-button:focus-visible {
+    outline: 3px solid var(--color-primary);
+    outline-offset: 3px;
+}
+
+@media (max-width: 480px) {
+
+    .success-icon {
+        width: 64px;
+        height: 64px;
+        font-size: 34px;
+        margin-bottom: 20px;
+    }
+
+    .success-card h2 {
+        font-size: 1.65rem;
+    }
+
+    .success-card .continue-button {
+        font-size: 1rem;
+    }
+}
+
+.timer-container {
+    background: var(--color-highlight);
+    border-radius: 12px;
+    text-align: center;
+    padding: 12px;
+    margin-bottom: 18px;
+}
+
+.timer-container p {
+    margin: 0;
+    color: var(--color-secondary);
+    font-size: .875rem;
+}
+
+#timer {
+    font-family: var(--font-primary);
+    font-size: 1.8rem;
+    font-weight: 600;
+    color: var(--color-primary);
+    margin-top: 4px;
+}
+
+#timer.timer-warning {
+    color: var(--color-accent);
+}
+
+.timeout-card {
+    display: none;
+    text-align: center;
+}
+
+.timeout-card:target {
+    display: block;
+}
+
+main:has(.timeout-card:target) #phone-form {
+    display: none;
+}
+
+.timeout-icon {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    width: 76px;
+    height: 76px;
+    margin: 0 auto 24px;
+    border-radius: 50%;
+    background: #fce9e4;
+    color: var(--color-accent);
+    font-family: var(--font-primary);
+    font-size: 40px;
+    font-weight: 600;
+}
+
+.timeout-card h2 {
+    margin-bottom: 16px;
+    line-height: 1.25;
+}
+
+.timeout-card p {
+    color: var(--color-secondary);
+    font-size: .875rem;
+    line-height: 1.6;
+    margin: 0 0 28px;
+}
+
+@media (max-width: 480px) {
+    .timeout-icon {
+        width: 64px;
+        height: 64px;
+        font-size: 34px;
+        margin-bottom: 20px;
+    }
+
+    .timeout-card h2 {
+        font-size: 1.65rem;
+    }
+
+    .timeout-card .continue-button {
+        font-size: 1rem;
+    }
+}
